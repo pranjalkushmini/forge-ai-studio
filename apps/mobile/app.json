@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "Forge AI Studio",
+    "slug": "forge-ai-studio",
+    "scheme": "forgeai",
+    "version": "1.0.0",
+    "orientation": "default",
+    "userInterfaceStyle": "dark",
+    "android": {
+      "package": "com.forgeai.studio"
+    },
+    "ios": {
+      "bundleIdentifier": "com.forgeai.studio"
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}

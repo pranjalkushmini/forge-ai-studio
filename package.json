@@ -1,0 +1,10 @@
+{
+  "name": "forge-ai-studio",
+  "private": true,
+  "workspaces": ["apps/*", "packages/*"],
+  "scripts": {
+    "mobile": "npm run start --workspace apps/mobile",
+    "server": "npm run dev --workspace apps/server",
+    "check": "npm run check --workspaces --if-present"
+  }
+}
